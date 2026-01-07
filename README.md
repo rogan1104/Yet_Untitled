@@ -1,6 +1,6 @@
-# 🎬 FrameFlow – Film Making Platform
+# 🎬 Yet Untitled – Film Making Platform
 
-FrameFlow is a web-based platform designed for filmmakers and creators to collaborate, showcase projects, and manage film-related content in one place.
+YetUntitled is a web-based platform designed for filmmakers and creators to collaborate, showcase projects, and manage film-related content in one place.
 
 This project was built as part of my learning journey in full-stack web development.
 
@@ -28,7 +28,7 @@ This project was built as part of my learning journey in full-stack web developm
 
 ## 📸 Live Demo
 
-👉 Live Website: https://frameflow-collective-4txt.vercel.app/
+👉 Live Website: https://yetuntitled.vercel.app/
 
 ---
 
